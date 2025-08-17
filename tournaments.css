@@ -1,0 +1,200 @@
+body{
+    background-color: #DFF2EB;
+    color: #4A628A;
+}
+
+/**navbar**/
+
+.navbar{
+    height: 70px;
+    background-color: #001F3F;
+    color: #EAD8B1;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.icon{
+    font-size: xx-large;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-tabs{
+    font-size: xx-large;
+}
+
+.nav-tabs a{
+    text-decoration: none;
+    color: #EAD8B1;
+}
+
+.nav-tabs a:hover{
+    text-decoration: underline;
+}
+
+/**content**/
+
+#title
+{
+    font-family: "Gill Sans", sans-serif;
+    font-size: 30px;
+    font-weight: bold;   
+}   
+font{
+    font-size: 50px;
+    font-family: "Gill Sans", sans-serif;
+} 
+h2{
+    font-size: 40px;
+    font-family: "Gill Sans", sans-serif;
+    text-decoration: underline;
+}
+ul{
+    font-size: x-large;
+    font-family: cursive;
+}
+h3{
+    font-size: 40px;
+    font-family: "Gill Sans", sans-serif;
+    text-decoration: underline;
+}
+ol{
+    font-size: x-large;
+    font-family: cursive;
+}
+#image1{
+    border-style: solid;
+    width: fit-content;
+    border-width: 5px;
+    border-radius: 10px;
+}
+#image2{
+    border-style: solid;
+    width: fit-content;
+    border-width: 5px;
+    border-radius: 10px;
+}
+#div1{
+    margin-bottom: 45px;
+}
+p{
+    font-family: cursive;
+    font-size: xx-large;
+}
+#vid1{
+    border-style: solid;
+    width: fit-content;
+    border-radius: 15px;
+    border-width: 5px;
+}
+
+/** footer**/
+
+footer{
+    background-color: #001F3F;
+    border-top: 2px solid black;
+    margin-top: 25px;
+}
+
+.feedback{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.feedback a{
+    text-decoration: none;
+    color: #EAD8B1;
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.feedback a:hover{
+    text-decoration: underline;
+}
+
+.foot-socials{
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.insta{
+    width: 90px;
+    height: 90px;
+    background-image: url("insta.jpg");
+    background-size: cover;
+    border-radius: 20px;
+    animation-name: animate;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+.snap{
+    width: 90px;
+    height: 90px;
+    margin-left: 40px;
+    background-image: url("snap1.jpg");
+    background-size: cover;
+    border-radius: 20px;
+    animation-name: animate;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+.twitter{
+    width: 90px;
+    height: 90px;
+    margin-left: 40px;
+    background-image: url("twitter1.jpg");
+    background-size: cover;
+    border-radius: 20px;
+    animation-name: animate;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+.linkedin{
+    width: 90px;
+    height: 90px;
+    margin-left: 40px;
+    background-image: url("linkedin1.jpg");
+    background-size: cover;
+    border-radius: 20px;
+    animation-name: animate;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes animate {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+}
+
+.linkedin:hover{
+    border: 3px solid white;
+}
+
+.twitter:hover{
+    border: 3px solid white;
+}
+
+.snap:hover{
+    border: 3px solid white;
+}
+
+.insta:hover{
+    border: 3px solid white;
+}
